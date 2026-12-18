@@ -1,0 +1,154 @@
+{
+  "container_type": "Author",
+  "filled": [
+    "basics",
+    "publications",
+    "indices",
+    "counts"
+  ],
+  "scholar_id": "32hFINYAAAAJ",
+  "source": "AUTHOR_PROFILE_PAGE",
+  "name": "Yuhuan You",
+  "url_picture": "https://scholar.googleusercontent.com/citations?view_op=view_photo&user=32hFINYAAAAJ&citpid=2",
+  "affiliation": "Peking University",
+  "organization": 10725744176602846184,
+  "interests": [
+    "Computational Acoustic Scene Analysis"
+  ],
+  "email_domain": "@stu.pku.edu.cn",
+  "homepage": "https://konoyo-014.github.io/",
+  "citedby": 51,
+  "publications": {
+    "32hFINYAAAAJ:j3f4tGmQtD8C": {
+      "container_type": "Publication",
+      "source": "AUTHOR_PUBLICATION_ENTRY",
+      "bib": {
+        "title": "Qwen3. 8-omni: Towards native omni-modal agents",
+        "pub_year": "2026",
+        "citation": "arXiv preprint arXiv:2609.25611, 2026"
+      },
+      "filled": false,
+      "author_pub_id": "32hFINYAAAAJ:j3f4tGmQtD8C",
+      "num_citations": 19,
+      "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=17182204949418960598",
+      "cites_id": [
+        "17182204949418960598"
+      ]
+    },
+    "32hFINYAAAAJ:hFOr9nPyWt4C": {
+      "container_type": "Publication",
+      "source": "AUTHOR_PUBLICATION_ENTRY",
+      "bib": {
+        "title": "The world is not mono: Enabling spatial understanding in large audio-language models",
+        "pub_year": "2026",
+        "citation": "arXiv preprint arXiv:2601.02954, 2026"
+      },
+      "filled": false,
+      "author_pub_id": "32hFINYAAAAJ:hFOr9nPyWt4C",
+      "num_citations": 12,
+      "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=18355256735126200961",
+      "cites_id": [
+        "18355256735126200961"
+      ]
+    },
+    "32hFINYAAAAJ:hC7cP41nSMkC": {
+      "container_type": "Publication",
+      "source": "AUTHOR_PUBLICATION_ENTRY",
+      "bib": {
+        "title": "TA-V2A: Textually assisted video-to-audio generation",
+        "pub_year": "2025",
+        "citation": "ICASSP 2025-2025 IEEE International Conference on Acoustics, Speech and …, 2025"
+      },
+      "filled": false,
+      "author_pub_id": "32hFINYAAAAJ:hC7cP41nSMkC",
+      "num_citations": 11,
+      "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=18381394108885498376",
+      "cites_id": [
+        "18381394108885498376"
+      ]
+    },
+    "32hFINYAAAAJ:RHpTSmoSYBkC": {
+      "container_type": "Publication",
+      "source": "AUTHOR_PUBLICATION_ENTRY",
+      "bib": {
+        "title": "SHB-AE: Spherical harmonic beamforming based Ambisonics encoding and upscaling method for smartphone microphone array",
+        "pub_year": "2026",
+        "citation": "Audio Engineering Society 2025 Convention, 2026"
+      },
+      "filled": false,
+      "author_pub_id": "32hFINYAAAAJ:RHpTSmoSYBkC",
+      "num_citations": 5,
+      "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16220194470167322706,5087980024660950818",
+      "cites_id": [
+        "16220194470167322706",
+        "5087980024660950818"
+      ]
+    },
+    "32hFINYAAAAJ:R3hNpaxXUhUC": {
+      "container_type": "Publication",
+      "source": "AUTHOR_PUBLICATION_ENTRY",
+      "bib": {
+        "title": "OmniEcho: Audio-Visual Spatial Understanding for Omni-Modal Embodied Agents",
+        "pub_year": "2026",
+        "citation": "arXiv preprint arXiv:2609.23407, 2026"
+      },
+      "filled": false,
+      "author_pub_id": "32hFINYAAAAJ:R3hNpaxXUhUC",
+      "num_citations": 2,
+      "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1671619763022628826",
+      "cites_id": [
+        "1671619763022628826"
+      ]
+    },
+    "32hFINYAAAAJ:HDshCWvjkbEC": {
+      "container_type": "Publication",
+      "source": "AUTHOR_PUBLICATION_ENTRY",
+      "bib": {
+        "title": "Flow-HOA: Generative Joint Optimization for Ambisonics Encoding via Flow Matching",
+        "pub_year": "2026",
+        "citation": "Audio Engineering Society 2026 Convention, 2026"
+      },
+      "filled": false,
+      "author_pub_id": "32hFINYAAAAJ:HDshCWvjkbEC",
+      "num_citations": 2,
+      "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=14831948879461098472",
+      "cites_id": [
+        "14831948879461098472"
+      ]
+    },
+    "32hFINYAAAAJ:r0BpntZqJG4C": {
+      "container_type": "Publication",
+      "source": "AUTHOR_PUBLICATION_ENTRY",
+      "bib": {
+        "title": "Any Channel Count, One Token Stream: Incorporating Spatial Audio Understanding and Reasoning into Large Audio-Language Models",
+        "pub_year": "2026",
+        "citation": "arXiv preprint arXiv:2611.18112, 2026"
+      },
+      "filled": false,
+      "author_pub_id": "32hFINYAAAAJ:r0BpntZqJG4C",
+      "num_citations": 0
+    },
+    "32hFINYAAAAJ:TQgYirikUcIC": {
+      "container_type": "Publication",
+      "source": "AUTHOR_PUBLICATION_ENTRY",
+      "bib": {
+        "title": "Spherical Harmonic Beamforming–Based Ambisonics Encoding Method in Frequency and Time Domain",
+        "pub_year": "2026",
+        "citation": "Journal of the Audio Engineering Society 74 (6), 2026"
+      },
+      "filled": false,
+      "author_pub_id": "32hFINYAAAAJ:TQgYirikUcIC",
+      "num_citations": 0
+    }
+  },
+  "citedby5y": 51,
+  "hindex": 4,
+  "hindex5y": 4,
+  "i10index": 3,
+  "i10index5y": 3,
+  "cites_per_year": {
+    "2025": 3,
+    "2026": 48
+  },
+  "updated": "2026-12-18T03:45:30.677651+00:00"
+}
