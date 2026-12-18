@@ -1,22 +1,25 @@
-# main links links
+# main links
 main:
   - title: "About Me"
     url: "/#about-me"
 
-  - title: "Research Focus"
-    url: "/#-research-focus"
+  - title: "Research"
+    url: "/#research-focus"
 
   - title: "News"
-    url: "/#-news"
+    url: "/#news"
 
   - title: "Publications"
-    url: "/#-publications"
+    url: "/#publications"
 
-  - title: "Honors and Awards"
-    url: "/#-honors-and-awards"
+  - title: "Projects"
+    url: "/#selected-projects"
 
-  - title: "Educations"
-    url: "/#-educations"
+  - title: "Experience"
+    url: "/#experience"
 
-  - title: "Internships"
-    url: "/#-internships"
+  - title: "Education"
+    url: "/#education"
+
+  - title: "CV"
+    url: "/files/Yuhuan_You_CV.pdf"
