@@ -10,6 +10,8 @@ def main() -> None:
     if not scholar_id:
         raise ValueError("GOOGLE_SCHOLAR_ID environment variable is empty")
 
+    scholarly.set_timeout(15)
+    scholarly.set_retries(1)
     author: dict = scholarly.search_author_id(scholar_id)
     scholarly.fill(author, sections=["basics", "indices", "counts", "publications"])
     author["updated"] = datetime.now(timezone.utc).isoformat()

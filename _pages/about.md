@@ -24,7 +24,7 @@ I am currently seeking PhD opportunities starting in Fall 2027.
 [CV (PDF)](/files/Yuhuan_You_CV.pdf) &nbsp;|&nbsp; <a href="https://scholar.google.com/citations?user=32hFINYAAAAJ"><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations" alt="Google Scholar citations" style="vertical-align: middle;"></a>
 
 
-# 🔬 Research Focus {: #research-focus}
+<h1 id="research-focus">🔬 Research Focus</h1>
 
 - **Embodied audio-visual 3D spatial understanding and active perception.** Combining multichannel spatial audio (FOA/HOA) with visual context so embodied agents can localize everyday sound sources, reason over 3D geometry, and navigate actively in dynamic scenes (*OmniEcho*, *TWNM*).
 
@@ -37,7 +37,7 @@ I am currently seeking PhD opportunities starting in Fall 2027.
 If your interests align with these directions, I would be very glad to connect and explore collaboration.
 
 
-# 🔥 News {: #news}
+<h1 id="news">🔥 News</h1>
 - *2026.12*: &nbsp;🎉🎉 Our paper ["OmniEcho: Audio-Visual Spatial Understanding for Omni-Modal Embodied Agents"](https://arxiv.org/abs/2609.23407) has been accepted to **ICLR 2027**!
 - *2026.12*: &nbsp;🎤 Presented ["The World is Not Mono"](https://nips.cc/virtual/2026/poster/155515) at **NeurIPS 2026** in Sydney (Poster #S2606), and released the [training/evaluation code](https://github.com/Konoyo-014/TWNM), [benchmark](https://huggingface.co/datasets/KonoyoBC/TWNM-FOA-Benchmark), [checkpoints](https://huggingface.co/KonoyoBC/TWNM), and [online evaluator](https://huggingface.co/spaces/KonoyoBC/TWNM-FOA-Evaluator).
 - *2026.11*: &nbsp;📄 Released our preprint ["Any Channel Count, One Token Stream: Incorporating Spatial Audio Understanding and Reasoning into Large Audio-Language Models"](https://arxiv.org/abs/2611.18112) (SpheraAudio) together with the open-source [SpheraQA benchmark](https://github.com/Konoyo-014/SpheraQA).
@@ -50,7 +50,7 @@ If your interests align with these directions, I would be very glad to connect a
 - *2024.12*: &nbsp;🎉🎉 Paper "TA-V2A: Textually Assisted Video-to-Audio Generation" accepted to **ICASSP 2025**!
 
 
-# 📝 Publications {: #publications}
+<h1 id="publications">📝 Publications</h1>
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027</div><img src='images/OmniEcho_overview.png' alt="OmniEcho and OmniEchoBench overview" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
@@ -165,23 +165,23 @@ Qwen Team (**Yuhuan You**: Contributor)
 </div>
 
 
-# 🛠️ Selected Projects {: #selected-projects}
+<h1 id="selected-projects">🛠️ Selected Projects</h1>
 - **DCASE / BioDCASE 2026 Multi-Task Research Program** (*2026*): Led a five-task research program with 19 system variants (16 listed in official results), achieving **BioDCASE Task 3 system rank 2**, **BioDCASE Task 1 runner-up team standing** after deduplicating submissions, and **DCASE Task 4 team rank 6**.
 - **[spherical-array-processing](https://github.com/Konoyo-014/spherical-array-processing)** (*2026 - Present*, [PyPI v0.6.0](https://pypi.org/project/spherical-array-processing/)): MIT-licensed Python toolkit spanning spherical-harmonic transforms and rotations, array simulation, fixed/adaptive beamforming, MUSIC/SRP/ESPRIT localization, Ambisonics encoding/decoding, binaural rendering, and room acoustics, with automated tests and CI.
 - **[SpeakType](https://github.com/Konoyo-014/SpeakType)** (*2025 - Present*, `v3.0.0`): Open-source on-device macOS voice input app using Qwen3-ASR and an optional local Ollama model, with push-to-talk dictation, streaming preview, adaptive hotword learning, context-aware refinement, and plugin hooks.
 
 
-# 💻 Experience {: #experience}
+<h1 id="experience">💻 Experience</h1>
 - *2026.01 - Present*, **Research Intern**, Alibaba Tongyi Lab, Qwen-Omni Team — Spatial audio understanding, reasoning, training, and evaluation for large audio-language and omni-modal foundation models (*Qwen3.8-Omni*, *SpheraAudio*, *OmniEcho*).
 - *2024.12 - 2026.07*, **Graduate Research Assistant**, Peking University × Beijing Xiaomi Mobile Software Co., Ltd. — Spatial audio Ambisonics encoding, upscaling, and rendering for sparse, irregular microphone arrays on smartphones, robots, and vehicles (*Flow-HOA*, *SHB-AE*).
 
 
-# 📖 Education {: #education}
+<h1 id="education">📖 Education</h1>
 - *2024.09 - 2027.07 (expected)*, M.S. in Intelligence Science and Technology, School of Intelligence Science and Technology, Peking University (Advisor: Prof. Tianshu Qu; research focus on hearing, speech, music, and multimodal spatial audio intelligence).
 - *2020.09 - 2024.07*, B.S. in Intelligence Science and Technology, Yuanpei College, Peking University — Graduated *summa cum laude* with honors as a member of the Turing Class.
 
 
-# 🎖 Honors and Awards {: #honors-and-awards}
+<h1 id="honors-and-awards">🎖 Honors and Awards</h1>
 - *2025.09* Graduate Special Academic Scholarship, Peking University
 - *2020.09* Mingde Scholarship, Peking University
 - *2020.09* Freshman First Class Scholarship, Peking University
