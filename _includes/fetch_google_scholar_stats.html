@@ -14,7 +14,7 @@
             Array.prototype.forEach.call(citationEles, function (element) {
                 var paperId = element.getAttribute('data');
                 if (pubs[paperId] && pubs[paperId]['num_citations'] > 0) {
-                    element.textContent = ' | Citations: ' + pubs[paperId]['num_citations'];
+                    element.textContent = ' · Citations: ' + pubs[paperId]['num_citations'];
                 }
             });
         });

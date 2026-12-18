@@ -16,7 +16,7 @@ I am a third-year master's student at the School of Intelligence Science and Tec
 My research focuses on spatial audio, embodied audio-visual 3D spatial understanding, and large audio-language models (LALMs).
 I am currently seeking PhD opportunities starting in Fall 2027.
 
-[CV (PDF)](/files/Yuhuan_You_CV.pdf) &nbsp;|&nbsp; <a href="https://scholar.google.com/citations?user=32hFINYAAAAJ"><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations" alt="Google Scholar citations" style="vertical-align: middle;"></a>
+[CV (PDF)](/files/Yuhuan_You_CV.pdf) &nbsp;·&nbsp; <a href="https://scholar.google.com/citations?user=32hFINYAAAAJ"><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations" alt="Google Scholar citations" style="vertical-align: middle;"></a>
 
 
 <h1 id="research-focus">🔬 Research Focus</h1>
@@ -54,7 +54,7 @@ If your interests align with these directions, I would be very glad to connect a
 
 Ruixun Liu, Yuxuan Wang, Jiacheng Xie, **Yuhuan You**, Donghua Cai, Junming Lin, Xiong-Hui Chen, Zhifang Guo, Yunfei Chu, Qize Yang, Xize Cheng, Jin Xu, Yiwu Zhong
 
-**Venue:** ICLR 2027 (accepted). [arXiv](https://arxiv.org/abs/2609.23407) | [Project Page](https://pku-value-lab.github.io/OmniEcho/) | [Code](https://github.com/PKU-VaLuE-Lab/OmniEcho) | [Dataset](https://huggingface.co/datasets/PKU-VaLuE-Lab/OmniEchoBench) | [Leaderboard](https://pku-value-lab.github.io/OmniEcho/leaderboard/)<span class='show_paper_citations' data='32hFINYAAAAJ:R3hNpaxXUhUC'></span>
+**Venue:** ICLR 2027 (accepted). [arXiv](https://arxiv.org/abs/2609.23407) · [Project Page](https://pku-value-lab.github.io/OmniEcho/) · [Code](https://github.com/PKU-VaLuE-Lab/OmniEcho) · [Dataset](https://huggingface.co/datasets/PKU-VaLuE-Lab/OmniEchoBench) · [Leaderboard](https://pku-value-lab.github.io/OmniEcho/leaderboard/)<span class='show_paper_citations' data='32hFINYAAAAJ:R3hNpaxXUhUC'></span>
 
 *OmniEchoBench covers six tasks: 2,972 question-answer pairs over 197 real-world spatial audio-visual scenes and 900 sound-guided navigation samples from 30 environments. OmniEcho adds a first-order Ambisonics spatial encoder to a pretrained omni-modal model while retaining its semantic audio pathway, advancing spatial audio-visual perception and sound-guided navigation.*
 
@@ -68,7 +68,7 @@ Ruixun Liu, Yuxuan Wang, Jiacheng Xie, **Yuhuan You**, Donghua Cai, Junming Lin,
 
 **Yuhuan You**, Lai Wei, Tianshu Qu
 
-**Venue:** NeurIPS 2026 (Main Track, Poster). [arXiv](https://arxiv.org/abs/2601.02954) | [OpenReview](https://openreview.net/forum?id=51hFveUNno) | [NeurIPS](https://nips.cc/virtual/2026/poster/155515) | [Poster](https://nips.cc/media/PosterPDFs/NeurIPS%202026/155515.png?open=1) | [Talk](https://slideslive.com/39092044) | [Code](https://github.com/Konoyo-014/TWNM) | [Benchmark](https://huggingface.co/datasets/KonoyoBC/TWNM-FOA-Benchmark) | [Checkpoints](https://huggingface.co/KonoyoBC/TWNM) | [Evaluator](https://huggingface.co/spaces/KonoyoBC/TWNM-FOA-Evaluator)<span class='show_paper_citations' data='32hFINYAAAAJ:hFOr9nPyWt4C'></span>
+**Venue:** NeurIPS 2026 (Main Track, Poster). [arXiv](https://arxiv.org/abs/2601.02954) · [OpenReview](https://openreview.net/forum?id=51hFveUNno) · [NeurIPS](https://nips.cc/virtual/2026/poster/155515) · [Poster](https://nips.cc/media/PosterPDFs/NeurIPS%202026/155515.png?open=1) · [Talk](https://slideslive.com/39092044) · [Code](https://github.com/Konoyo-014/TWNM) · [Benchmark](https://huggingface.co/datasets/KonoyoBC/TWNM-FOA-Benchmark) · [Checkpoints](https://huggingface.co/KonoyoBC/TWNM) · [Evaluator](https://huggingface.co/spaces/KonoyoBC/TWNM-FOA-Evaluator)<span class='show_paper_citations' data='32hFINYAAAAJ:hFOr9nPyWt4C'></span>
 
 *This work formulates a hierarchical audio scene analysis pipeline that extends large audio-language models from mono recognition to 3D spatial reasoning in complex acoustic scenes. It contributes a scalable 4-channel FOA simulation pipeline, a hybrid spatial-semantic architecture with four-stage progressive training (including SAPO), and a metadata-grounded benchmark spanning perception, relational integration, and cognitive reasoning.*
 
@@ -82,7 +82,7 @@ Ruixun Liu, Yuxuan Wang, Jiacheng Xie, **Yuhuan You**, Donghua Cai, Junming Lin,
 
 **Yuhuan You**, Wenxiang Guo, Zhifang Guo, Yuxuan Wang, Jin Xu
 
-**arXiv:** [2611.18112](https://arxiv.org/abs/2611.18112) | [Code (SpheraQA)](https://github.com/Konoyo-014/SpheraQA) | [Dataset (ModelScope)](https://modelscope.cn/datasets/Konoyo/SpheraQA)<span class='show_paper_citations' data='32hFINYAAAAJ:r0BpntZqJG4C'></span>
+**arXiv:** [2611.18112](https://arxiv.org/abs/2611.18112) · [Code (SpheraQA)](https://github.com/Konoyo-014/SpheraQA) · [Dataset (ModelScope)](https://modelscope.cn/datasets/Konoyo/SpheraQA)<span class='show_paper_citations' data='32hFINYAAAAJ:r0BpntZqJG4C'></span>
 
 *SpheraAudio handles recordings of arbitrary channel counts (mono, stereo, FOA, or higher-order multichannel arrays) within a single token stream by interleaving Spatial AuT tokens with AuT audio tokens under Spatial Multimodal RoPE (SMRoPE) and training explicit spatial chain-of-thought reasoning across three stages. We also release SpheraQA, containing 22,197 hierarchical spatial audio questions over 7,686 FOA recordings.*
 
@@ -96,7 +96,7 @@ Ruixun Liu, Yuxuan Wang, Jiacheng Xie, **Yuhuan You**, Donghua Cai, Junming Lin,
 
 Qwen Team (**Yuhuan You**: Contributor)
 
-**arXiv:** [2609.25611](https://arxiv.org/abs/2609.25611) | [Official Blog](https://qwen.ai/blog?id=qwen3.8-omni-flash)<span class='show_paper_citations' data='32hFINYAAAAJ:j3f4tGmQtD8C'></span>
+**arXiv:** [2609.25611](https://arxiv.org/abs/2609.25611) · [Official Blog](https://qwen.ai/blog?id=qwen3.8-omni-flash)<span class='show_paper_citations' data='32hFINYAAAAJ:j3f4tGmQtD8C'></span>
 
 *Technical report for Qwen3.8-Omni-Flash, a native omni-modal agentic foundation model spanning text, image, audio, and video with a sparse MoE backbone and 1M-token context. Incorporates a Spatial AuT encoder for multichannel spatial audio perception (such as FOA) interleaved with semantic audio tokens.*
 
@@ -110,7 +110,7 @@ Qwen Team (**Yuhuan You**: Contributor)
 
 **Yuhuan You**, Yufan Qian, Tianshu Qu, Bin Wang, Xueyang Lv
 
-**Venue:** AES Europe 2026 Convention (AES 160th Convention). [arXiv](https://arxiv.org/abs/2606.04570) | [Author PDF](/files/Flow_HOA_AES_Europe_2026_author_version.pdf)<span class='show_paper_citations' data='32hFINYAAAAJ:HDshCWvjkbEC'></span>
+**Venue:** AES Europe 2026 Convention (AES 160th Convention). [arXiv](https://arxiv.org/abs/2606.04570) · [Author PDF](/files/Flow_HOA_AES_Europe_2026_author_version.pdf)<span class='show_paper_citations' data='32hFINYAAAAJ:HDshCWvjkbEC'></span>
 
 *Flow-HOA formulates HOA FIR filter design as a generative joint optimization problem, using conditional flow matching to refine a physics-informed prior under a composite perceptual objective spanning waveform, spectral, energy, and spatial fidelity. On a real sparse smartphone array, it surpasses the analytical ASM baseline in both objective signal/spatial metrics and subjective sound quality.*
 
@@ -124,7 +124,7 @@ Qwen Team (**Yuhuan You**: Contributor)
 
 **Yuhuan You**, Yufan Qian, Tianshu Qu, Bin Wang, Xueyang Lv
 
-**Venue:** *Journal of the Audio Engineering Society*, 74(6):417–429, 2026. [DOI](https://doi.org/10.17743/jaes.2022.0275) | [Author PDF](/files/SHB_AE_JAES_2026_author_version.pdf)<span class='show_paper_citations' data='32hFINYAAAAJ:TQgYirikUcIC'></span>
+**Venue:** *Journal of the Audio Engineering Society*, 74(6):417–429, 2026. [DOI](https://doi.org/10.17743/jaes.2022.0275) · [Author PDF](/files/SHB_AE_JAES_2026_author_version.pdf)<span class='show_paper_citations' data='32hFINYAAAAJ:TQgYirikUcIC'></span>
 
 *This paper generalizes SHB-AE into a unified signal-independent framework that reformulates Ambisonics encoding as beamforming and develops both a frequency-domain design with high-frequency compensation and a broadband time-domain FIR design, with comprehensive objective and subjective robustness evaluations on a real smartphone array.*
 
@@ -138,7 +138,7 @@ Qwen Team (**Yuhuan You**: Contributor)
 
 **Yuhuan You**, Yufan Qian, Tianshu Qu, Bin Wang, Xueyang Lv
 
-**Venue:** AES Europe 2025 (158th Convention). [arXiv](https://arxiv.org/abs/2606.04584) | [AES e-Library](https://aes2.org/publications/elibrary-page/?id=22912) | [Author PDF](/files/SHB_AE_AES_Europe_2025_author_version.pdf)<span class='show_paper_citations' data='32hFINYAAAAJ:RHpTSmoSYBkC'></span>
+**Venue:** AES Europe 2025 (158th Convention). [arXiv](https://arxiv.org/abs/2606.04584) · [AES e-Library](https://aes2.org/publications/elibrary-page/?id=22912) · [Author PDF](/files/SHB_AE_AES_Europe_2025_author_version.pdf)<span class='show_paper_citations' data='32hFINYAAAAJ:RHpTSmoSYBkC'></span>
 
 *This AES proceedings paper introduced the core SHB-AE idea: using spherical-harmonic beamforming to enable Ambisonics encoding and order upscaling with a sparse, irregular smartphone microphone array under noisy and reverberant conditions.*
 
@@ -152,7 +152,7 @@ Qwen Team (**Yuhuan You**: Contributor)
 
 **Yuhuan You**, Xihong Wu, Tianshu Qu
 
-**Venue:** ICASSP 2025. [IEEE Xplore](https://doi.org/10.1109/ICASSP49660.2025.10887573) | [arXiv](https://arxiv.org/abs/2503.10700)<span class='show_paper_citations' data='32hFINYAAAAJ:hC7cP41nSMkC'></span>
+**Venue:** ICASSP 2025. [IEEE Xplore](https://doi.org/10.1109/ICASSP49660.2025.10887573) · [arXiv](https://arxiv.org/abs/2503.10700)<span class='show_paper_citations' data='32hFINYAAAAJ:hC7cP41nSMkC'></span>
 
 *TA-V2A introduces a textually assisted video-to-audio framework that aligns video, audio, and language features through contrastive pretraining and latent feature mixing, combining LLM-generated prompts, prompt refinement, and guided latent diffusion during inference.*
 
