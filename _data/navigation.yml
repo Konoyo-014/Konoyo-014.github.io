@@ -1,15 +1,26 @@
+# main links
 main:
   - title: "Research"
     url: "#research-focus"
+
   - title: "News"
     url: "#news"
+
   - title: "Publications"
     url: "#publications"
+
   - title: "Projects"
     url: "#selected-projects"
+
   - title: "Experience"
     url: "#experience"
+
   - title: "Education"
     url: "#education"
+
   - title: "Honors"
     url: "#honors-and-awards"
+
+  - title: "CV"
+    url: "/files/Yuhuan_You_CV.pdf"
+    external: true

@@ -1,9 +1,0 @@
-- period: "2026.01 – Present"
-  title: "Research Intern"
-  org: "Alibaba Tongyi Lab · Qwen-Omni Team"
-  detail: "Spatial audio understanding, reasoning, training, and evaluation for large audio-language and omni-modal foundation models (<em>Qwen3.8-Omni</em>, <em>SpheraAudio</em>, <em>OmniEcho</em>)."
-
-- period: "2024.12 – 2026.07"
-  title: "Graduate Research Assistant"
-  org: "Peking University × Beijing Xiaomi Mobile Software Co., Ltd."
-  detail: "Spatial audio Ambisonics encoding, upscaling, and rendering for sparse, irregular microphone arrays on smartphones, robots, and vehicles (<em>Flow-HOA</em>, <em>SHB-AE</em>)."

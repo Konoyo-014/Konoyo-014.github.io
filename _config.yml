@@ -1,13 +1,15 @@
 # Site Settings
 title                    : "Yuhuan You"
-description              : "M.S. student at Peking University and Research Intern at Alibaba Tongyi Lab (Qwen-Omni Team). Research on spatial audio, embodied audio-visual 3D spatial understanding, and large audio-language models."
+description              : "Third-year master's student at Peking University."
 url                      : "https://konoyo-014.github.io"
 baseurl                  : ""
 repository               : "Konoyo-014/Konoyo-014.github.io"
 google_scholar_stats_use_cdn : false
 
-# Analytics & Verification
+# google analytics
 google_analytics_id      :
+
+# SEO Related
 google_site_verification :
 bing_site_verification   :
 baidu_site_verification  :
@@ -15,21 +17,42 @@ baidu_site_verification  :
 # Site Author
 author:
   name             : "Yuhuan You"
-  cn_name          : "游宇寰"
   avatar           : "images/avatar_y_DSC04525.jpg"
-  role             : "M.S. Student · Peking University"
-  internship       : "Research Intern · Alibaba Tongyi Lab (Qwen&#8209;Omni)"
-  status           : "Seeking Fall 2027 PhD"
-  advisor          : "Prof. Tianshu Qu"
   bio              : "Peking University"
   location         : "Beijing, China"
+  employer         :
+  pubmed           :
   googlescholar    : "https://scholar.google.com/citations?user=32hFINYAAAAJ"
   email            : "you_yuhuan@stu.pku.edu.cn"
   cv               : "/files/Yuhuan_You_CV.pdf"
   researchgate     : "https://www.researchgate.net/profile/Yuhuan-You"
+  uri              :
+  bitbucket        :
+  codepen          :
+  dribbble         :
+  flickr           :
+  facebook         :
+  foursquare       :
   github           : "Konoyo-014"
+  google_plus      :
+  keybase          :
+  instagram        :
+  impactstory      :
+  lastfm           :
   linkedin         : "yuhuan-you-75721b398"
+  dblp             :
   orcid            : "https://orcid.org/0009-0007-0874-138X"
+  pinterest        :
+  soundcloud       :
+  stackoverflow    :
+  steam            :
+  tumblr           :
+  twitter          :
+  vine             :
+  weibo            :
+  xing             :
+  youtube          :
+  wikipedia        :
 
 # Reading Files
 include:

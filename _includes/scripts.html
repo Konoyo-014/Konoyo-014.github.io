@@ -1,2 +1,13 @@
-<script src="{{ '/assets/js/site.js' | relative_url }}" defer></script>
+<script src="{{ '/assets/js/main.min.js' | relative_url }}"></script>
+<script>
+  document.querySelectorAll('.page__content a[href]').forEach(function (link) {
+    var href = link.getAttribute('href') || '';
+    if (/^https?:\/\//i.test(href) || /\.pdf($|[?#])/i.test(href)) {
+      link.setAttribute('target', '_blank');
+      link.setAttribute('rel', 'noopener noreferrer');
+    }
+  });
+</script>
+
 {% include analytics.html %}
+{% include fetch_google_scholar_stats.html %}
