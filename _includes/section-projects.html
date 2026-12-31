@@ -1,0 +1,35 @@
+<section class="section" id="selected-projects">
+  <h2 class="section-heading">Selected Projects</h2>
+
+  <div class="project-list">
+    {% for proj in site.data.projects %}
+      <article class="project-card">
+        <div class="project-card__top">
+          <div class="project-card__title-wrap">
+            <h3 class="project-card__title">
+              {% if proj.title_url %}
+                <a href="{{ proj.title_url }}" target="_blank" rel="noopener noreferrer">{{ proj.title }}</a>
+              {% else %}
+                {{ proj.title }}
+              {% endif %}
+            </h3>
+            {% if proj.tag %}
+              <span class="project-tag">{{ proj.tag }}</span>
+            {% endif %}
+          </div>
+          <time class="project-period">{{ proj.period }}</time>
+        </div>
+
+        <p class="project-card__desc">{{ proj.description }}</p>
+
+        {% if proj.links and proj.links.size > 0 %}
+          <div class="pub-links">
+            {% for link in proj.links %}
+              <a class="link-pill" href="{{ link.url }}" target="_blank" rel="noopener noreferrer">{{ link.label }}</a>
+            {% endfor %}
+          </div>
+        {% endif %}
+      </article>
+    {% endfor %}
+  </div>
+</section>

@@ -1,33 +1,50 @@
----
-layout: compress
----
-
 <!doctype html>
-<html lang="en" class="no-js">
+<html lang="en" data-theme="light">
   <head>
     {% include head.html %}
     {% include head/custom.html %}
   </head>
 
-  <body>
+  <body data-scholar-repo="{{ site.repository }}">
+    <a class="skip-link" href="#main-content">Skip to content</a>
 
-    {% include browser-upgrade.html %}
     {% include masthead.html %}
 
-    <div id="main" role="main">
-      {% include sidebar.html %}
-    
-      <article class="page" itemscope itemtype="http://schema.org/CreativeWork">
-        {% if page.title %}<meta itemprop="headline" content="{{ page.title | markdownify | strip_html | strip_newlines | escape_once }}">{% endif %}
-        <div class="page__inner-wrap">
-          <section class="page__content" itemprop="text">
-            {{ content }}
-          </section>
+    <main class="page-shell" id="top">
+      <div class="layout-grid">
+        {% include sidebar.html %}
+
+        <div class="main-content" id="main-content">
+          {{ content }}
         </div>
-      </article>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="site-footer__inner">
+        <p>&copy; {{ site.time | date: "%Y" }} {{ site.title }} &middot; School of Intelligence Science and Technology, Peking University</p>
+        <a href="#top" class="back-to-top">Back to top &uarr;</a>
+      </div>
+    </footer>
+
+    <div class="lightbox" id="figure-lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-caption" hidden>
+      <div class="lightbox__backdrop" data-lightbox-close></div>
+      <div class="lightbox__panel" role="document">
+        <div class="lightbox__header">
+          <p class="lightbox__caption" id="lightbox-caption"></p>
+          <button type="button" class="lightbox__close" data-lightbox-close aria-label="Close figure preview">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M18 6 6 18"></path>
+              <path d="m6 6 12 12"></path>
+            </svg>
+          </button>
+        </div>
+        <div class="lightbox__canvas">
+          <img id="lightbox-img" src="" alt="">
+        </div>
+      </div>
     </div>
 
     {% include scripts.html %}
-
   </body>
 </html>
