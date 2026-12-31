@@ -1,3 +1,2 @@
-bibtexparser<2
-httpx<0.28
-scholarly==1.7.11
+beautifulsoup4>=4.12
+requests>=2.31

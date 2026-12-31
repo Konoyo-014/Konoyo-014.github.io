@@ -14,9 +14,7 @@
             Array.prototype.forEach.call(citationEles, function (element) {
                 var paperId = element.getAttribute('data');
                 if (pubs[paperId] && pubs[paperId]['num_citations'] > 0) {
-                    var count = pubs[paperId]['num_citations'];
-                    element.textContent = count + (count === 1 ? ' citation' : ' citations');
-                    element.className = 'show_paper_citations paper-citations';
+                    element.textContent = ' · Citations: ' + pubs[paperId]['num_citations'];
                 }
             });
         });

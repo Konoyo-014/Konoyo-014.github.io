@@ -18,9 +18,6 @@ main:
   - title: "Education"
     url: "#education"
 
-  - title: "Honors"
-    url: "#honors-and-awards"
-
   - title: "CV"
     url: "/files/Yuhuan_You_CV.pdf"
     external: true

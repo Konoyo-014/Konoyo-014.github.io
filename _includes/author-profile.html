@@ -2,10 +2,10 @@
   {% assign author = site.data.authors[page.author] %}{% else %}{% assign author = site.author %}
 {% endif %}
 
-<div itemscope itemtype="https://schema.org/Person" class="profile_box">
+<div itemscope itemtype="http://schema.org/Person" class="profile_box">
 
   <div class="author__avatar">
-    <img src="{{ author.avatar | relative_url }}" alt="{{ author.name }}">
+    <img src="{{ author.avatar }}" class="author__avatar" alt="{{ author.name }}">
   </div>
 
   <div class="author__content">
@@ -16,16 +16,22 @@
   <div class="author__urls-wrapper">
     <ul class="author__urls social-icons">
       {% if site.description %}
-        <li><div class="author__desc">{{ site.description }}</div></li>
+        <li><div style="white-space: normal; margin-bottom: 1em;">{{ site.description }}</div></li>
       {% endif %}
       {% if author.location %}
-        <li><span class="author__meta"><i class="fa fa-fw fa-map-marker-alt" aria-hidden="true"></i> {{ author.location }}</span></li>
+        <li><i class="fa fa-fw fa-map-marker" aria-hidden="true"></i> {{ author.location }}</li>
+      {% endif %}
+      {% if author.employer %}
+        <li><i class="fa fa-fw fa-map-marker" aria-hidden="true"></i> {{ author.employer }}</li>
+      {% endif %}
+      {% if author.uri %}
+        <li><a href="{{ author.uri }}" target="_blank" rel="noopener noreferrer"><i class="fas fa-fw fa-link" aria-hidden="true"></i> Website</a></li>
       {% endif %}
       {% if author.email %}
         <li><a href="mailto:{{ author.email }}"><i class="fas fa-fw fa-envelope" aria-hidden="true"></i> Email</a></li>
       {% endif %}
       {% if author.cv %}
-        <li><a href="{{ author.cv | relative_url }}" target="_blank" rel="noopener noreferrer"><i class="fas fa-fw fa-file-alt" aria-hidden="true"></i> CV</a></li>
+        <li><a href="{{ author.cv }}" target="_blank" rel="noopener noreferrer"><i class="fas fa-fw fa-file-alt" aria-hidden="true"></i> CV</a></li>
       {% endif %}
       {% if author.researchgate %}
         <li><a href="{{ author.researchgate }}" target="_blank" rel="noopener noreferrer"><i class="fab fa-fw fa-researchgate" aria-hidden="true"></i> ResearchGate</a></li>
@@ -40,16 +46,19 @@
         <li><a href="{{ author.googlescholar }}" target="_blank" rel="noopener noreferrer"><i class="fas fa-fw fa-graduation-cap" aria-hidden="true"></i> Google Scholar</a></li>
       {% endif %}
       {% if author.orcid %}
-        <li><a href="{{ author.orcid }}" target="_blank" rel="noopener noreferrer"><i class="ai ai-orcid ai-fw" aria-hidden="true"></i> ORCID</a></li>
+        <li><a href="{{ author.orcid }}" target="_blank" rel="noopener noreferrer"><i class="ai ai-orcid-square ai-fw" aria-hidden="true"></i> ORCID</a></li>
       {% endif %}
     </ul>
 
-    <div class="author__urls_sm social-icons">
+    <div class="author__urls_sm">
+      {% if author.uri %}
+        <a href="{{ author.uri }}" target="_blank" rel="noopener noreferrer" aria-label="Website" title="Website"><i class="fas fa-fw fa-link" aria-hidden="true"></i></a>
+      {% endif %}
       {% if author.email %}
         <a href="mailto:{{ author.email }}" aria-label="Email" title="Email"><i class="fas fa-fw fa-envelope" aria-hidden="true"></i></a>
       {% endif %}
       {% if author.cv %}
-        <a href="{{ author.cv | relative_url }}" target="_blank" rel="noopener noreferrer" aria-label="CV" title="CV"><i class="fas fa-fw fa-file-alt" aria-hidden="true"></i></a>
+        <a href="{{ author.cv }}" target="_blank" rel="noopener noreferrer" aria-label="CV" title="CV"><i class="fas fa-fw fa-file-alt" aria-hidden="true"></i></a>
       {% endif %}
       {% if author.researchgate %}
         <a href="{{ author.researchgate }}" target="_blank" rel="noopener noreferrer" aria-label="ResearchGate" title="ResearchGate"><i class="fab fa-fw fa-researchgate" aria-hidden="true"></i></a>
@@ -64,7 +73,7 @@
         <a href="{{ author.googlescholar }}" target="_blank" rel="noopener noreferrer" aria-label="Google Scholar" title="Google Scholar"><i class="fas fa-fw fa-graduation-cap" aria-hidden="true"></i></a>
       {% endif %}
       {% if author.orcid %}
-        <a href="{{ author.orcid }}" target="_blank" rel="noopener noreferrer" aria-label="ORCID" title="ORCID"><i class="ai ai-orcid ai-fw" aria-hidden="true"></i></a>
+        <a href="{{ author.orcid }}" target="_blank" rel="noopener noreferrer" aria-label="ORCID" title="ORCID"><i class="ai ai-orcid-square ai-fw" aria-hidden="true"></i></a>
       {% endif %}
     </div>
   </div>
